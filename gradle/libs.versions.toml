@@ -1,0 +1,59 @@
+[versions]
+codechickenlib = "3.2.3.358"
+modularui = "3.0.4"
+groovyscript = "1.2.0-hotfix1"
+bogosorter = "7102721-deobf-6717233-sources-6717234" # Inventory Bogo Sorter - v1.5.0
+keybindingpatch = "5951859" # Key Binding Patch v1.3.3.3, needed by Inventory Bogo Sorter v1.5.0+
+crafttweaker = "1.12-4.1.20.700"
+ae2uel = "v0.56.4"
+ctm = "2915363" # ConnectedTexturesMod 1.0.2.31
+
+journerymap = "5172461" # JourneyMap 5.7.1p3
+voxelmap = "3029445" # VoxelMap 1.9.28
+xaero = "5394758" # Xaero's Minimap 24.2.0
+ftblibrary = "2985811" # FTB Library 5.4.7.2
+ftbutilities = "3157548" # FTB Utilities 5.4.1.131
+opencomputers = "5274236" # OpenComputers 1.8.5+179e1c3
+hwyla = "2568751" # HWYLA 1.8.26-B41
+baubles = "2518667" # Baubles 1.5.2
+forestry = "2684780" # Forestry 5.8.2.387
+chisel = "2915375" # Chisel 1.0.2.45
+littletiles = "4750222" # LittleTiles 1.5.82-1.12.2
+creativecore = "4722163" # Creative Core 1.10.71
+
+beebetteratbees = "2627215" # BeeBetterAtBees 2.0.3 (recommended to enable when testing Forestry compat)
+jeibees = "2490058" # JEIBees 0.9.0.5 (recommended to enable when testing Forestry compat)
+binnies = "2916129" # Binnie 2.5.1.203
+magicbees = "2855061" # Magic Bees 3.2.25
+gendustry = "2516215" # Gendustry 1.6.5.8
+bdlib = "2518031" # BdLib 1.14.3.12
+
+[libraries]
+codechickenlib = { module = "codechicken:codechickenlib", version.ref = "codechickenlib" }
+modularui = { module = "com.cleanroommc:modularui", version.ref = "modularui" }
+groovyscript = { module = "com.cleanroommc:groovyscript", version.ref = "groovyscript" }
+bogosorter = { module = "curse.maven:inventory-bogosorter-632327", version.ref = "bogosorter" }
+keybindingpatch = { module = "curse.maven:key-binding-patch-928895", version.ref = "keybindingpatch" }
+crafttweaker = { module = "CraftTweaker2:CraftTweaker2-MC1120-Main", version.ref = "crafttweaker" }
+ae2uel = { module = "appeng:ae2-uel", version.ref = "ae2uel" }
+ctm = { module = "curse.maven:ctm-267602", version.ref = "ctm" }
+
+journerymap = { module = "curse.maven:journeymap-32274", version.ref = "journerymap" }
+voxelmap = { module = "curse.maven:voxelmap-225179", version.ref = "voxelmap" }
+xaero = { module = "curse.maven:xaeros-263420", version.ref = "xaero" }
+ftblibrary = { module = "curse.maven:ftb-library-legacy-forge-237167", version.ref = "ftblibrary" }
+ftbutilities = { module = "curse.maven:ftb-utilities-forge-237102", version.ref = "ftbutilities" }
+opencomputers = { module = "curse.maven:opencomputers-223008", version.ref = "opencomputers" }
+hwyla = { module = "curse.maven:hwyla-253449", version.ref = "hwyla" }
+baubles = { module = "curse.maven:baubles-227083", version.ref = "baubles" }
+forestry = { module = "curse.maven:forestry-59751", version.ref = "forestry" }
+chisel = { module = "curse.maven:chisel-235279", version.ref = "chisel" }
+littletiles = { module = "curse.maven:littletiles-257818", version.ref = "littletiles" }
+creativecore = { module = "curse.maven:creativecore-257814", version.ref = "creativecore" }
+
+beebetteratbees = { module = "curse.maven:beebetteratbees-244516", version.ref = "beebetteratbees" }
+jeibees = { module = "curse.maven:jei-bees-248370", version.ref = "jeibees" }
+binnies = { module = "curse.maven:binnies-mods-223525", version.ref = "binnies" }
+magicbees = { module = "curse.maven:magic-bees-65764", version.ref = "magicbees" }
+gendustry = { module = "curse.maven:gendustry-70492", version.ref = "gendustry" }
+bdlib = { module = "curse.maven:bdlib-70496", version.ref = "bdlib" }

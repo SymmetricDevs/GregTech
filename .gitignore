@@ -9,6 +9,10 @@ thumbs.db
 
 *.class
 
+### Kotlin ###
+
+**/.kotlin/
+
 # Mobile Tools for Java (J2ME)
 .mtj.tmp/
 
@@ -74,7 +78,7 @@ local.properties
 .idea_modules/
 /classes/
 /out/
-/build/
+**/build/
 .run/
 
 # Linux

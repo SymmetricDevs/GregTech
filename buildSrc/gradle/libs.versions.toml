@@ -1,0 +1,19 @@
+[versions]
+ideaExt = "1.1.8" # org.jetbrains.gradle.plugin.idea-ext
+rfg = "1.4.9" # com.gtnewhorizons.retrofuturagradle
+cfg = "1.3.37" # net.darkhax.curseforgegradle
+minotaur = "2.10.0" # com.modrinth.minotaur
+spotless = "8.12.0" # com.diffplug.spotless
+gitversion = "5.2.0" # com.palantir.git-version
+shadow = "9.6.1" # com.github.johnrengelman.shadow -> com.gradleup.shadow
+download = "5.7.0" # de.undercouch.download
+
+[libraries]
+ideaExt = { group = "gradle.plugin.org.jetbrains.gradle.plugin.idea-ext", name = "gradle-idea-ext" , version.ref = "ideaExt" }
+rfg = { group = "com.gtnewhorizons", name = "retrofuturagradle", version.ref = "rfg" }
+cfg = { group = "net.darkhax.curseforgegradle", name = "net.darkhax.curseforgegradle.gradle.plugin", version.ref = "cfg" }
+minotaur = { group = "com.modrinth.minotaur", name = "com.modrinth.minotaur.gradle.plugin", version.ref = "minotaur" }
+spotless = { group = "com.diffplug.spotless", name = "com.diffplug.spotless.gradle.plugin", version.ref = "spotless" }
+gitversion = { group = "com.palantir.git-version", name = "com.palantir.git-version.gradle.plugin", version.ref = "gitversion" }
+shadow = { group = "com.gradleup.shadow", name = "com.gradleup.shadow.gradle.plugin", version.ref = "shadow" }
+download = { group = "de.undercouch.download", name = "de.undercouch.download.gradle.plugin", version.ref = "download" }

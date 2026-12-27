@@ -1,0 +1,36 @@
+package extensions
+
+import com.gtnewhorizons.retrofuturagradle.modutils.ModUtils
+import org.gradle.api.artifacts.Dependency
+import org.gradle.api.artifacts.dsl.DependencyHandler
+import org.gradle.api.internal.artifacts.dependencies.DependencyVariant
+import org.gradle.api.provider.Provider
+
+abstract class ModExtension(dependencies: DependencyHandler) {
+
+    private val rfg by lazy { dependencies.extensions.getByType(ModUtils.RfgDependencyExtension::class.java) }
+
+    fun of(dependencyNotation: Any): Any {
+        if (dependencyNotation is Provider<*>) {
+            return of(dependencyNotation.get())
+        }
+
+        return when (dependencyNotation) {
+            is Dependency -> of(dependencyNotation)
+            else -> rfg.deobf(dependencyNotation)
+        }
+    }
+
+    fun of(provider: Provider<out Dependency>): String {
+        return of(provider.get())
+    }
+
+    fun of(dependency: Dependency): String {
+        var depSpec = "${dependency.group}:${dependency.name}:${dependency.version}"
+        if (dependency is DependencyVariant) {
+            depSpec = "$depSpec:${(dependency as DependencyVariant).classifier}"
+        }
+        return rfg.deobf(depSpec) as String
+    }
+
+}
